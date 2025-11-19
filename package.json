@@ -6,17 +6,21 @@
     "dev": "next dev --turbopack",
     "build": "next build --turbopack",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "studio": "drizzle-kit studio"
   },
   "dependencies": {
     "@auth/drizzle-adapter": "^1.11.1",
     "@radix-ui/react-slot": "^1.2.4",
+    "@trpc/client": "^11.7.1",
+    "@trpc/server": "^11.7.1",
     "@types/bcryptjs": "^3.0.0",
     "bcryptjs": "^3.0.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "dotenv": "^17.2.3",
     "drizzle-orm": "^0.44.7",
+    "drizzle-zod": "^0.8.3",
     "lucide-react": "^0.553.0",
     "next": "15.5.6",
     "next-auth": "^5.0.0-beta.30",

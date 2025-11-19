@@ -15,7 +15,6 @@ import { drizzle } from "drizzle-orm/postgres-js"
 import type { AdapterAccountType } from "@auth/core/adapters"
 // 创建数据库连接池
 const pool = postgres(process.env.DATABASE_URL!, { max: 1 })
-
 // 导出数据库连接
 export const db = drizzle(pool)
 // 用户表

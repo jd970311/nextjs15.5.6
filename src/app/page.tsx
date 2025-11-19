@@ -1,5 +1,3 @@
-
-
 import { signIn } from '@/auth';
 import { Button } from '@/components/Buttons';
 
@@ -10,7 +8,7 @@ export default function Home() {
         action={async () => {
           'use server';
           // 登录完成后，重定向到home页面
-          await signIn('github', { redirectTo: '/home' });
+          await signIn('github', { redirectTo: '/dashboard' });
         }}
       >
         <Button>github登录</Button>
